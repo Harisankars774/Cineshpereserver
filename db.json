@@ -1,0 +1,260 @@
+{
+  "movies": [
+    {
+      "title": "Bethlehem Kudumba Unit",
+      "year": "2026",
+      "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Bethlehem_Kudumba_Unit_Movie_Poster.jpg/250px-Bethlehem_Kudumba_Unit_Movie_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "director": "Girish A.D.",
+      "genre": " Romantic Drama",
+      "language": "Malayalam",
+      "rating": "8.3",
+      "description": "A heartwarming romantic comedy exploring love, family relationships and second chances.",
+      "id": "10"
+    },
+    {
+      "title": "Ramayana Part 1",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7z8HenI_sakyaGVzokYDm_hyX4BGoJswDsqFbFwDJSCMxwz0EBAK_rvjbT_rfpzxLy0HJ&s=10",
+      "year": "2026",
+      "description": "Ramayana-Exploring Lord Rama's Life Part 1",
+      "language": "Hindi,Malayalam,Telugu",
+      "genre": "Mythology",
+      "director": "Nitesh Tiwari",
+      "rating": "8.3",
+      "id": "ygAz3fr8FUU"
+    },
+    {
+      "id": "12",
+      "title": "Manjummel Boys",
+      "year": "2024",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5uNTzF4J6PaC9HcBGyUCuukhAGaOBKl1qC9opNbUdKdR_2iY7WYAivuxONFNusGPJATDWbQ&s=10",
+      "director": "Chidambaram",
+      "genre": "Adventure Thriller",
+      "language": "Malayalam",
+      "rating": "8.2",
+      "description": "A group of friends embark on a trip that turns into a daring rescue mission."
+    },
+    {
+      "id": "9",
+      "title": "12th Fail",
+      "year": "2023",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5DkHD2DdxZsC6JwO2bWHD087VaJiANsYHDU7nr_JjRYwQzby5CdS6HkQqDHjmDw-U0r-4_g&s=10",
+      "director": "Vidhu Vinod Chopra",
+      "genre": "Drama",
+      "language": "Hindi",
+      "rating": "8.7",
+      "description": "A young man struggles to overcome obstacles while preparing for the civil services examination."
+    },
+    {
+      "id": "5",
+      "title": "Top Gun: Maverick",
+      "year": "2022",
+      "poster": "https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg",
+      "director": "Joseph Kosinski",
+      "genre": "Action",
+      "language": "English",
+      "rating": "8.2",
+      "description": "Maverick trains a new generation of pilots for a dangerous special mission."
+    },
+    {
+      "id": "6",
+      "title": "Everything Everywhere All at Once",
+      "year": "2022",
+      "poster": "https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg",
+      "director": "Daniel Kwan, Daniel Scheinert",
+      "genre": "Sci-Fi",
+      "language": "English",
+      "rating": "7.8",
+      "description": "An ordinary woman discovers alternate versions of herself while trying to save the multiverse."
+    },
+    {
+      "id": "2",
+      "title": "Dune",
+      "year": "2021",
+      "poster": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+      "director": "Denis Villeneuve",
+      "genre": "Sci-Fi",
+      "language": "English",
+      "rating": "8.0",
+      "description": "A young nobleman travels to a dangerous desert planet to secure his family's future."
+    },
+    {
+      "id": "4",
+      "title": "Spider-Man: No Way Home",
+      "year": "2021",
+      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "director": "Jon Watts",
+      "genre": "Action",
+      "language": "English",
+      "rating": "8.2",
+      "description": "Peter Parker faces enemies from across the multiverse after his identity is revealed."
+    },
+    {
+      "id": "11",
+      "title": "Drishyam 2",
+      "year": "2021",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZMbWCvX26iKRiaIPX4LDc2eDt5O-vhmWUCV7ihO2_mhV0gO3YeZm1VLz7kv2c06hpan0Qw&s=10",
+      "director": "Jeethu Joseph",
+      "genre": "Thriller",
+      "language": "Malayalam",
+      "rating": "8.5",
+      "description": "Georgekutty faces new challenges as the investigation into his family's past continues."
+    },
+    {
+      "id": "7",
+      "title": "Dangal",
+      "year": "2016",
+      "poster": "https://image.tmdb.org/t/p/w500/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+      "director": "Nitesh Tiwari",
+      "genre": "Sports Drama",
+      "language": "Hindi",
+      "rating": "8.3",
+      "description": "A former wrestler trains his daughters to become wrestling champions."
+    },
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "year": "2014",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGW7C6dkLMzUE-wYDb0t-Ze6UkSQlRzbkHdFbeuqJDeXCglJqSHLx52z2--O6a-gipTe5aIg&s=10",
+      "director": "Christopher Nolan",
+      "genre": "Sci-Fi",
+      "language": "English",
+      "rating": "8.8",
+      "description": "A team of explorers travels through a wormhole in space to ensure humanity's survival."
+    },
+    {
+      "id": "8",
+      "title": "Andhadhun",
+      "year": "2018",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsV5R1-i0bLsAbKI52lys_HJvwIvYXVzDkHiNQeGQxhvSsqAC2qU_hEOhnmnDTTj_6_RI&s=10",
+      "director": "Sriram Raghavan",
+      "genre": "Thriller",
+      "language": "Hindi",
+      "rating": "8.2",
+      "description": "A blind pianist gets involved in a mysterious murder case."
+    },
+    {
+      "title": "Officer on Duty",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkgRj0bENBeEQ2uQCOBfFYkpTww4-G8CAK4MLrRmGCaj0BrUEyGRspcWc3Twh_ljJqXlgc&s=10",
+      "year": "2025",
+      "description": "A demoted cop looks into fake jewelry criminals, getting caught up in a risky world of bad guys, putting his life in danger as he tries to solve the case.",
+      "language": "Malayalam",
+      "genre": "Thriller",
+      "director": "Jithu Ashraf",
+      "rating": "9",
+      "id": "klXkazhZNOM"
+    },
+    {
+      "title": "Dhurandhar",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbGp4Z-5N_jeiUvIrzXJC_VBJnICjcxPePFZfdCyF-YFo989caoqa3edjH8oGY86sjJEIiXg&s=10",
+      "year": "2025",
+      "description": "An undercover Indian operative infiltrates the dangerous criminal network of Karachi's Lyari suburb. However, he must systematically climb through the ranks to destroy it from within.",
+      "language": "Hindi",
+      "genre": "Action",
+      "director": "Aditya Dhar",
+      "rating": "8.2",
+      "id": "4xerzsDjsvI"
+    },
+    {
+      "title": "Dune:Part Two",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+      "year": "2024",
+      "description": " Follows exiled Paul Atreides as he teams up with Chani and the Fremen on Arrakis to take revenge on those who destroyed his family",
+      "language": "English",
+      "genre": "Adventure",
+      "director": "Denis Villeneuve",
+      "rating": "8.4",
+      "id": "BfMhBqG0Vyw"
+    },
+    {
+      "title": "The Wild Robot",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Nq-MCAEoQRCE-1kfgtWcMPiiy4-YIz3bYzCq8lfMZvUiylT62cX56yU3fohZL3Ot00ywMg&s=10",
+      "year": "2024",
+      "description": "A robot stranded in the island learns to survive in the wild ",
+      "language": "English",
+      "genre": "Adventure",
+      "director": "Chris Sanders",
+      "rating": "8.1",
+      "id": "0jq15Exs7G8"
+    },
+    {
+      "title": "Oppenheimer",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FFJNBaIXvhEwqXXw40rYYDci8jPlYxWfy9082flliYoZ-SqqZjy0az-G5rIWuSJp2pn7xQ&s=10",
+      "year": "2023",
+      "description": "The story follows scientist J.Robert Oppenheimer's role in developing first atom bomb during World War 2",
+      "language": "English",
+      "genre": "Drama",
+      "director": "Christopher Nolan",
+      "rating": "8.3",
+      "id": "WEhPyfi4ALs"
+    },
+    {
+      "title": "Aavesham",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9MNVNvQEI4-8Ild4lqwkVjs-uQHlhlNhfjwNuVy1BOnhC007tgFcww6Iss8QHxYD1pQzQcg&s=10",
+      "year": "2024",
+      "description": "Three college students seek help from a local gangster named Ranga to take revenge on their seniors",
+      "language": "Malayalam",
+      "genre": "Comedy",
+      "director": "Jithu Madhavan",
+      "rating": "7.8",
+      "id": "-cUozA5C1c8"
+    },
+    {
+      "title": "Premalu",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5JFRVLV67f7LNCR7KYmg-lJZBsI6v7eKQiJo6XgNR3yB0slhQ4EEwVdmfy_WHxoVOYmzD&s=10",
+      "year": "2024",
+      "description": "A young man moves to Hyderabad and develops feeling for a girl leading to series of humorous situations",
+      "language": "Malayalam",
+      "genre": "Romantic Comedy",
+      "director": "Girish A.D.",
+      "rating": "7.8",
+      "id": "jMJCUZfOQdw"
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "qAmkQtAqtso",
+      "title": "Andhadhun",
+      "year": "2018",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsV5R1-i0bLsAbKI52lys_HJvwIvYXVzDkHiNQeGQxhvSsqAC2qU_hEOhnmnDTTj_6_RI&s=10",
+      "director": "Sriram Raghavan",
+      "genre": "Thriller",
+      "language": "Hindi",
+      "rating": "8.2",
+      "description": "A blind pianist gets involved in a mysterious murder case."
+    },
+    {
+      "title": "Dhurandhar",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbGp4Z-5N_jeiUvIrzXJC_VBJnICjcxPePFZfdCyF-YFo989caoqa3edjH8oGY86sjJEIiXg&s=10",
+      "year": "2025",
+      "description": "An undercover Indian operative infiltrates the dangerous criminal network of Karachi's Lyari suburb. However, he must systematically climb through the ranks to destroy it from within.",
+      "language": "Hindi",
+      "genre": "Action",
+      "director": "Aditya Dhar",
+      "rating": "8.2",
+      "id": "fTKzo7SfAkU"
+    },
+    {
+      "id": "6-fgkrPQmTE",
+      "title": "Top Gun: Maverick",
+      "year": "2022",
+      "poster": "https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg",
+      "director": "Joseph Kosinski",
+      "genre": "Action",
+      "language": "English",
+      "rating": "8.2",
+      "description": "Maverick trains a new generation of pilots for a dangerous special mission."
+    },
+    {
+      "title": "Ramayana Part 1",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7z8HenI_sakyaGVzokYDm_hyX4BGoJswDsqFbFwDJSCMxwz0EBAK_rvjbT_rfpzxLy0HJ&s=10",
+      "year": "2026",
+      "description": "Ramayana-Exploring Lord Rama's Life Part 1",
+      "language": "Hindi,Malayalam,Telugu",
+      "genre": "Mythology",
+      "director": "Nitesh Tiwari",
+      "rating": "8.3",
+      "id": "rxZo1vxpTI0"
+    }
+  ]
+ 
+}
