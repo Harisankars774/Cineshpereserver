@@ -211,50 +211,7 @@
     }
   ],
   "watchlist": [
-    {
-      "id": "qAmkQtAqtso",
-      "title": "Andhadhun",
-      "year": "2018",
-      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsV5R1-i0bLsAbKI52lys_HJvwIvYXVzDkHiNQeGQxhvSsqAC2qU_hEOhnmnDTTj_6_RI&s=10",
-      "director": "Sriram Raghavan",
-      "genre": "Thriller",
-      "language": "Hindi",
-      "rating": "8.2",
-      "description": "A blind pianist gets involved in a mysterious murder case."
-    },
-    {
-      "title": "Dhurandhar",
-      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbGp4Z-5N_jeiUvIrzXJC_VBJnICjcxPePFZfdCyF-YFo989caoqa3edjH8oGY86sjJEIiXg&s=10",
-      "year": "2025",
-      "description": "An undercover Indian operative infiltrates the dangerous criminal network of Karachi's Lyari suburb. However, he must systematically climb through the ranks to destroy it from within.",
-      "language": "Hindi",
-      "genre": "Action",
-      "director": "Aditya Dhar",
-      "rating": "8.2",
-      "id": "fTKzo7SfAkU"
-    },
-    {
-      "id": "6-fgkrPQmTE",
-      "title": "Top Gun: Maverick",
-      "year": "2022",
-      "poster": "https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg",
-      "director": "Joseph Kosinski",
-      "genre": "Action",
-      "language": "English",
-      "rating": "8.2",
-      "description": "Maverick trains a new generation of pilots for a dangerous special mission."
-    },
-    {
-      "title": "Ramayana Part 1",
-      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7z8HenI_sakyaGVzokYDm_hyX4BGoJswDsqFbFwDJSCMxwz0EBAK_rvjbT_rfpzxLy0HJ&s=10",
-      "year": "2026",
-      "description": "Ramayana-Exploring Lord Rama's Life Part 1",
-      "language": "Hindi,Malayalam,Telugu",
-      "genre": "Mythology",
-      "director": "Nitesh Tiwari",
-      "rating": "8.3",
-      "id": "rxZo1vxpTI0"
-    }
+   
   ]
  
-}
+}   
